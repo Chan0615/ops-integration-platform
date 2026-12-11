@@ -1,0 +1,16 @@
+[Unit]
+Description=CHANOPS ops integration platform backend
+After=network.target mysqld.service
+Wants=mysqld.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/chanops/backend
+ExecStart=/opt/chanops/backend/bin/chanops-server -config /opt/chanops/backend/config.yaml
+Restart=always
+RestartSec=3
+Environment=GOTOOLCHAIN=local
+
+[Install]
+WantedBy=multi-user.target

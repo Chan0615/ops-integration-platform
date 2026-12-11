@@ -1,0 +1,26 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+frontend/dist/
+frontend/node_modules/
+
+# Go 编译产物
+backend/chanops
+backend/chanops.exe
+backend/server.exe
+*.exe
+
+# 配置文件（含密钥，不提交；模板见 config.example.yaml）
+backend/config.yaml
+backend/config.prod.yaml
+
+# IDE
+.idea/
+.vscode/
+
+# 运行时数据 / 日志
+backend/uploads/
+*.log
+*.tsbuildinfo

@@ -1,0 +1,21 @@
+server:
+  host: 127.0.0.1   # 本地开发用 127.0.0.1；部署改为 0.0.0.0
+  port: 8082
+
+database:
+  host: 192.168.234.129
+  port: 3306
+  user: root
+  password: change-me        # 这里填真实密码，不要把含密码的 config.yaml 提交到 git
+  database: ops_integration
+  charset: utf8mb4
+
+# AI（OpenAI 兼容）默认配置：url 与 key。
+# 「系统设置 → AI 配置」里未设置“当前使用”的 AI 时，兜底使用这里。
+ai:
+  base_url: "http://10.225.252.81:8090/v1"
+  api_key: "change-me"
+  model: "deepseek-v4.1-flash"
+
+# LDAP（域账号）HTTP API 地址，为空则仅本地账号登录。
+ldap: http://ldap.api.com:9099/
